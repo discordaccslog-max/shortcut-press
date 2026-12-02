@@ -35,7 +35,7 @@ window.SHORTCUT_PRODUCTS = {
     page: "data-analysis-pivot-tables-charts.html",
     guidePath: "guides/data-analysis-pivot-tables-charts/",
     confirmationPath: "thank-you/data-analysis-pivot-tables-charts/",
-    checkoutUrl: ""
+    checkoutUrl: "https://buy.stripe.com/3cIeVc7Ua10z25Ldhn0co00"
   },
   "document-formatting": {
     name: "Professional Document Formatting",
